@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "OfflineProducts",
+    "slug": "offline-products",
+    "scheme": "offlineproducts",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.offlineproducts",
+      "usesAppleSignIn": false,
+      "googleServicesFile": "./GoogleService-Info.plist"
+    },
+    "android": {
+      "package": "com.example.offlineproducts",
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png"
+        }
+      ]
+    ],
+    "extra": {
+      "apiBase": "http://localhost:4000/api",
+      "easProjectId": "",
+      "eas": {
+        "projectId": "ee6e905c-1224-4d2c-81e8-494bc0a9238a"
+      }
+    },
+    "owner": "vaibhav117"
+  }
+}
